@@ -1,0 +1,11 @@
+{
+  "id": "hangul-nfc-fix",
+  "name": "Hangul NFC Fix",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Fix decomposed (NFD) Korean file names and note text from macOS so they display and search correctly on Windows, Linux and mobile.",
+  "author": "coconutwater9022",
+  "authorUrl": "https://github.com/coconutwater9022",
+  "fundingUrl": "https://toon.at/donate/watercoconut",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,8 @@
+{
+  "name": "hangul-nfc-obsidian",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Obsidian plugin: fix decomposed (NFD) Korean names and text",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "license": "MIT"
+}
